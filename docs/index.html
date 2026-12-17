@@ -111,11 +111,11 @@ float roundedBox(vec2 p,vec2 origin,vec2 size,float radius){
 }
 vec3 studio(vec2 p){
  float x=p.x,y=p.y;
- vec3 room=mix(vec3(.239,.278,.287),vec3(.084,.109,.134),night*.85);
+ vec3 room=mix(vec3(.54,.584,.574),vec3(.205,.248,.31),night*.85);
  float windowGlow=exp(-pow((x-175.)/465.,2.)-pow((y-90.)/350.,2.));
  room+=vec3(.119,.122,.100)*windowGlow;
  float table=smoothstep(308.,313.,y);
- vec3 wood=mix(vec3(.19,.162,.140),vec3(.095,.107,.125),night*.74);
+ vec3 wood=mix(vec3(.47,.407,.336),vec3(.195,.217,.261),night*.74);
  wood+=.044*windowGlow+.014*noise(p*vec2(.035,1.7));
  room=mix(room,wood,table);
  float shadow=exp(-pow((x-558.)/256.,4.)-pow((y-337.)/24.,2.));
